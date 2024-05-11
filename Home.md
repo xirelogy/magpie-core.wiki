@@ -155,4 +155,25 @@ Upon `composer.json` modified, you may proceed to modified the related project f
 ## Next steps
 
 The above is just a simple first step.
-You are recommended to proceed to the [full documentation](full/index.md).
+The following are topics in details.
+
+
+### Important features
+
+- [Configuration](full/Configuration.md)
+- [Routing (web server interface)](full/Routing.md)
+- [Console](full/Console.md)
+- [Internationalization (i18n)](full/i18n.md)
+- [Database](full/Database.md)
+- [Caches](full/Caches.md)
+
+### Other features
+
+- [Facades](full/Facades.md)
+  - [File system facade](full/Facades.md#file-system)
+  - [Logging](full/Facades.md#logging)
+  - [Console](full/Facades.md#console)
+  - [Random](full/Facades.md#random)
+  - [HTTP client](full/Facades.md#http-client)
+  - [MIME detection and resolution](full/Facades.md#mime-detection-and-resolution)
+- [Parsing inputs](full/Parsers.md)
