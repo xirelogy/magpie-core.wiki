@@ -28,6 +28,7 @@ Available commands:
   queue:run-worker               Run queue's worker
  route
   route:delete-caches            Delete route caches
+  route:list                     List routes
   route:refresh-caches           Refresh route caches
  schedule
   schedule:list                  List scheduled job
