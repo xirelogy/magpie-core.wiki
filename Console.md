@@ -151,18 +151,18 @@ Similar to collections in routing, `options` and `arguments` are also collection
 The `Console` facade provides a unified interface to interact with the console, whenever the console is available.
 By using `Console::output()`, texts can be written to the console.
 This function takes an optional second argument, which when specified, sets the display style of the output.
+
+Display styles are designed in aligned with PSR-3 log levels.
 The following common display styles are currently supported:
 
-| Style                   | Description                              | Shortcut facade      | Alias of                |
-|-------------------------|------------------------------------------|----------------------|-------------------------|
-| `DisplayStyle::ERROR`   | Output represents a critical error       | `Console::error()`   |                         |
-| `DisplayStyle::WARNING` | Output represents a warning              | `Console::warning()` |                         |
-| `DisplayStyle::SUCCESS` | Output is success message                | `Console::success()` | `DisplayStyle::SUCCESS` |
-| `DisplayStyle::STRONG`  | Output is highlighted                    | `Console::strong()`  |                         |
-| `DisplayStyle::INFO`    | Output is general information            | `Console::info()`    |                         |
-| `DisplayStyle::NOTE`    | Output is note / secondary message       | `Console::note()`    |                         |
-| `DisplayStyle::NORMAL`  | Output is normal message (default style) | `Console::normal()`  |                         |
-| `DisplayStyle::DEBUG`   | Output is debug message                  | `Console::debug()`   | `DisplayStyle::NORMAL`  |
-
-
+| Style                     | Description                              | Shortcut facade        | Alias of (deprecated)   |
+|---------------------------|------------------------------------------|------------------------|-------------------------|
+| `DisplayStyle::EMERGENCY` | Output represents an emergency error     | `Console::emergency()` |                         |
+| `DisplayStyle::ALERT`     | Output represents an alert error         | `Console::alert()`     |                         |
+| `DisplayStyle::CRITICAL`  | Output represents a critical error       | `Console::critical()`  |                         |
+| `DisplayStyle::ERROR`     | Output represents an error               | `Console::error()`     |                         |
+| `DisplayStyle::WARNING`   | Output represents a warning              | `Console::warning()`   |                         |
+| `DisplayStyle::NOTICE`    | Output is a notice (highlight)           | `Console::notice()`    | `DisplayStyle::STRONG`  |
+| `DisplayStyle::INFO`      | Output is general information (success)  | `Console::info()`      |                         |
+| `DisplayStyle::DEBUG`     | Output is debug message                  | `Console::debug()`     | `DisplayStyle::NOTE`    |
 
