@@ -97,7 +97,7 @@ This default relay can be customized in `AppConfig` using:
 - `createDefaultLogConfig()` to customize log related format (timezone, time string format, default source).
 
 The log relay may be overridden by environment variable, which provides more flexible configuration according to deployed environment.
-More details can be found in details [here](Facades.md#logging)
+More details can be found in details [here](Facades#logging)
 
 
 ### Routing configuration
@@ -123,7 +123,7 @@ In `AppConfig`, route handling can be further customized to include:
 - Response rendering (renderer matching, exceptions rendering)
 - Client's address resolution
 
-This will be discussed in details in [routing documentation](Routing.md#advanced-usage-and-configuration)
+This will be discussed in details in [routing documentation](Routing#advanced-usage-and-configuration)
 
 
 ### Console configuration

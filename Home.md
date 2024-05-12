@@ -17,11 +17,11 @@ For example, routes are registered in each of their corresponding controller.
 
 Notable features include:
 
-- [Flexible configuration](full/Configuration.md)
-- [Powerful routing](full/Routing.md)
-- [ORM supported database model](full/Database.md)
-- [High performance caching](full/Caches.md)
-- [Internationalization support](full/i18n.md)
+- [Flexible configuration](Configuration)
+- [Powerful routing](Routing)
+- [ORM supported database model](Database)
+- [High performance caching](Caches)
+- [Internationalization support](i18n)
 
 The framework is under active development.
 While it is being used in commercial production project developed by the author, the framework is still in a relatively early stage and minor breaking changes might happen when the framework is further refined.
@@ -160,20 +160,20 @@ The following are topics in details.
 
 ### Important features
 
-- [Configuration](full/Configuration.md)
-- [Routing (web server interface)](full/Routing.md)
-- [Console](full/Console.md)
-- [Internationalization (i18n)](full/i18n.md)
-- [Database](full/Database.md)
-- [Caches](full/Caches.md)
+- [Configuration](Configuration)
+- [Routing (web server interface)](Routing)
+- [Console](Console)
+- [Internationalization (i18n)](i18n)
+- [Database](Database)
+- [Caches](Caches)
 
 ### Other features
 
-- [Facades](full/Facades.md)
-  - [File system facade](full/Facades.md#file-system)
-  - [Logging](full/Facades.md#logging)
-  - [Console](full/Facades.md#console)
-  - [Random](full/Facades.md#random)
-  - [HTTP client](full/Facades.md#http-client)
-  - [MIME detection and resolution](full/Facades.md#mime-detection-and-resolution)
-- [Parsing inputs](full/Parsers.md)
+- [Facades](Facades)
+  - [File system facade](Facades#file-system)
+  - [Logging](Facades#logging)
+  - [Console](Facades#console)
+  - [Random](Facades#random)
+  - [HTTP client](Facades#http-client)
+  - [MIME detection and resolution](Facades#mime-detection-and-resolution)
+- [Parsing inputs](Parsers)

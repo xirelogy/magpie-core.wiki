@@ -46,7 +46,7 @@ class DemoDomain extends RouteDomain
 }
 ```
 
-Domains shall be then registered to the web application. This can be done in `AppRegistrar` (as mentioned [here](Configuration.md#discoveries-configuration)) or any class implementing `Magpie\System\Concepts\SystemBootable`, something like:
+Domains shall be then registered to the web application. This can be done in `AppRegistrar` (as mentioned [here](Configuration#discoveries-configuration)) or any class implementing `Magpie\System\Concepts\SystemBootable`, something like:
 
 ```php
 /**
@@ -59,7 +59,7 @@ public static function systemBoot(BootContext $context) : void
 }
 ```
 
-This is normally done in application's registrar, mentioned [here](Configuration.md#routing-configuration).
+This is normally done in application's registrar, mentioned [here](Configuration#routing-configuration).
 
 
 ## Controller classes
@@ -393,7 +393,7 @@ The following properties are available:
   - `headers` for request headers.
   - `serverVars` for server variables (alias of PHP's `$_SERVER`).
 
-Collections are extensions of `ParserHost` interface, and therefore support [common parsing](Parsers.md).
+Collections are extensions of `ParserHost` interface, and therefore support [common parsing](Parsers).
 
 The following functions are available:
 

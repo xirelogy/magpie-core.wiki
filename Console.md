@@ -143,7 +143,7 @@ The function takes an argument of the `\Magpie\Commands\Request` type which prov
 - `options` is a collection of options.
 - `arguments` is a collection of arguments.
 
-Similar to collections in routing, `options` and `arguments` are also collections and support [common parsing](Parsers.md).
+Similar to collections in routing, `options` and `arguments` are also collections and support [common parsing](Parsers).
 
 
 ## Console facade
