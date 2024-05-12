@@ -340,7 +340,7 @@ There are two places to register middlewares:
       yield from parent::getUseMiddlewares();
   
       yield ExampleMiddleware::class;
-      yield AnotherExampleMiddleware::class;  
+      yield AnotherExampleMiddleware::class;
   }
   ```
 - Declared using `RouteUseMiddleware` attribute in controller class and function:
